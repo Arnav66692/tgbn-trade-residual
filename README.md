@@ -58,4 +58,4 @@ python run.py --mode validation --archive data/tgbn-trade.zip > validation.json
 python run.py --mode backtest --archive data/tgbn-trade.zip > reproduced-backtest.json
 ```
 
-Small numerical differences are possible on other platforms. Runtime and memory depend on the machine. The pinned libraries and recorded platform provide the closest comparison. The report describes AI assistance, attribution and the benchmark's timing convention.
+Small numerical differences are possible on other platforms. Runtime and memory depend on the machine. The pinned libraries and recorded platform provide the closest comparison. The report describes attribution and the benchmark's timing convention.
